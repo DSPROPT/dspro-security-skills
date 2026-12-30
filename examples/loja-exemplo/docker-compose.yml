@@ -1,0 +1,19 @@
+services:
+  loja:
+    image: node:16
+    working_dir: /app
+    volumes: ["./:/app"]
+    command: npm start
+    ports: ["127.0.0.1:3000:3000"]
+    environment:
+      DATABASE_URL: postgres://loja:exemplo@db:5432/loja
+  db:
+    image: postgres:11
+    ports: ["5432:5432"]
+    environment:
+      POSTGRES_USER: loja
+      POSTGRES_PASSWORD: exemplo
+      POSTGRES_DB: loja
+    volumes: ["dados:/var/lib/postgresql/data"]
+volumes:
+  dados:

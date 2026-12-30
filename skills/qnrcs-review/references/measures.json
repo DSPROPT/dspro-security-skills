@@ -1,0 +1,313 @@
+[
+ {
+  "code": "GR.CO-3",
+  "title": "Obrigações legais e contratuais identificadas",
+  "control": "Os requisitos legais, regulamentares e contratuais para a cibersegurança são compreendidos e geridos.",
+  "measure": "Os requisitos legais e regulamentares relativos à cibersegurança devem ser identificados e aplicados.",
+  "evidence": "Evidência da gestão quotidiana da entidade que demonstre o cumprimento dos requisitos e obrigações legais de cibersegurança aplicáveis à entidade."
+ },
+ {
+  "code": "GR.CO-4",
+  "title": "Serviços de que os clientes dependem",
+  "control": "Os serviços críticos da entidade dos quais as partes interessadas externas dependem são identificados e comunicados.",
+  "measure": "Devem ser identificados e documentados os serviços críticos, dos quais as partes interessadas externas dependem.",
+  "evidence": "Registo documentado da identificação dos serviços críticos dos quais as partes interessadas externas dependem."
+ },
+ {
+  "code": "GR.CO-5",
+  "title": "O que é preciso para manter esses serviços",
+  "control": "Os requisitos de resiliência necessários para suportar a prestação de serviços críticos são definidos.",
+  "measure": "Os requisitos necessários para garantir o suporte de serviços críticos devem ser identificados e registados.",
+  "evidence": "Registo documentando da identificação dos requisitos de resiliência necessários para garantir o suporte dos serviços críticos."
+ },
+ {
+  "code": "GR.CO-6",
+  "title": "Serviços externos de que a empresa depende",
+  "control": "Os serviços críticos externos, dos quais a entidade depende, são identificados e comunicados.",
+  "measure": "Devem ser identificados, documentados, classificados e priorizados os serviços críticos externos dos quais a entidade depende, numa lógica de compreensão do seu papel na cadeia de abastecimento. A entidade deve comunicar às partes interessadas esta identificação, respeitando sempre o princípio da necessidade de saber. A entidade deve incluir no processo de gestão dos riscos esta identificação.",
+  "evidence": "Registo da identificação, e da comunicação dos serviços críticos externos dos quais a entidade depende. Registo do processo de gestão dos riscos que contempla os serviços críticos externos dos quais a entidade depende, incluindo a definição de critérios para a classificação e priorização destes serviços."
+ },
+ {
+  "code": "GR.GR-2",
+  "title": "Processo de gestão dos riscos",
+  "control": "Os processos de gestão dos riscos de cibersegurança estão incluídos na estratégia transversal da gestão de riscos da entidade.",
+  "measure": "A entidade deve identificar, aprovar, gerir e manter atualizados os processos de gestão dos riscos de cibersegurança.",
+  "evidence": "Evidência da gestão quotidiana que demonstre a implementação das várias fases de gestão de riscos da cibersegurança."
+ },
+ {
+  "code": "GR.FR-1",
+  "title": "Recursos e plano de melhoria aprovados pela gestão",
+  "control": "Os órgãos de gestão, direção e administração compreendem as suas funções e responsabilidades, e promovem uma cultura de cibersegurança, ética e de melhoria contínua.",
+  "measure": "Os órgãos de gestão, direção e administração devem disponibilizar os recursos necessários para a melhoria contínua da cibersegurança.",
+  "evidence": "Plano de Melhoria Contínua de Cibersegurança com medidas, prazos e recursos a afetar, aprovado pelos órgãos de gestão, direção e administração."
+ },
+ {
+  "code": "GR.FR-4",
+  "title": "Regras de uso dos equipamentos e contas",
+  "control": "A cibersegurança é contemplada nos processos de gestão de recursos humanos.",
+  "measure": "A entidade deve definir uma Política de Uso Aceitável, que seja abrangente para toda a entidade e que defina as regras para a utilização segura e responsável dos seus ativos. A entidade deve disponibilizar a Política de Uso Aceitável ao pessoal aquando da sua entrada, sensibilizando-os para garantir o cumprimento da mesma.",
+  "evidence": "Política de Uso Aceitável aprovada e implementada e registo da tomada de conhecimento pelo pessoal aquando da sua entrada."
+ },
+ {
+  "code": "GR.PP-1",
+  "title": "Política de cibersegurança",
+  "control": "As Políticas para a gestão de Cibersegurança, incluindo a Política de Cibersegurança, são definidas com base no contexto organizacional, na estratégia de cibersegurança e nas prioridades da entidade.",
+  "measure": "A entidade deve definir, documentar e atualizar a Política de Cibersegurança aprovada pelos órgãos de gestão, direção e administração, que inclua a identificação e atribuição de funções e responsabilidades em cibersegurança. A entidade deve divulgar a política internamente.",
+  "evidence": "Política de Cibersegurança, aprovada pelos órgãos de gestão, direção e administração. Registos da comunicação interna da Política de Cibersegurança."
+ },
+ {
+  "code": "GR.PP-2",
+  "title": "Plano de resposta a incidentes",
+  "control": "O Plano de Resposta a Incidentes é definido, comunicado, mantido e melhorado.",
+  "measure": "A entidade deve definir, aprovar, implementar e atualizar o Plano de Resposta a Incidentes com a devida atribuição e identificação de funções e responsabilidades.",
+  "evidence": "Plano de Resposta a Incidentes aprovado e implementado e devidamente atualizado.",
+  "first": true
+ },
+ {
+  "code": "GR.CA-7",
+  "title": "Avaliação anual dos fornecedores",
+  "control": "A entidade avalia os riscos de cibersegurança da cadeia de abastecimento.",
+  "measure": "A entidade deve efetuar avaliações do risco da cadeia de abastecimento pelo menos uma vez por ano ou sempre que relevante.",
+  "evidence": "Registo documentado das avaliações do risco da cadeia de abastecimento."
+ },
+ {
+  "code": "ID.GA-1",
+  "title": "Lista de equipamentos",
+  "control": "Os equipamentos e os demais recursos físicos geridos ou detidos pela entidade são inventariados.",
+  "measure": "Os equipamentos e os demais recursos físicos geridos ou detidos pela entidade são inventariados. O inventário deve ser documentado e atualizado.",
+  "evidence": "Inventário atualizado de equipamentos e recursos físicos."
+ },
+ {
+  "code": "ID.GA-2",
+  "title": "Lista de programas e aplicações",
+  "control": "Os recursos lógicos que suportam os processos dos serviços da entidade são inventariados.",
+  "measure": "O inventário de recursos lógicos deve refletir as plataformas de software e aplicações que são geridos ou detidos pela entidade. O inventário deve ser documentado e atualizado.",
+  "evidence": "Inventário atualizado de recursos lógicos."
+ },
+ {
+  "code": "ID.GA-4",
+  "title": "Lista de serviços de fornecedores",
+  "control": "Os serviços prestados por fornecedores são inventariados.",
+  "measure": "A entidade deve incluir no seu inventário de ativos os serviços prestados por fornecedores que utiliza e dos quais depende.",
+  "evidence": "Inventário de ativos que inclua os serviços prestados por fornecedores que a entidade utiliza e depende."
+ },
+ {
+  "code": "ID.GA-5",
+  "title": "O que é mais crítico está assinalado",
+  "control": "Os ativos são classificados de acordo com a sua criticidade.",
+  "measure": "Os ativos devem ser classificados de acordo com a sua criticidade e valor dos mesmos.",
+  "evidence": "Registo da classificação dos ativos de acordo com a sua criticidade e valor."
+ },
+ {
+  "code": "ID.GA-7",
+  "title": "Atualizações e manutenção",
+  "control": "Sistemas, hardware, software, serviços e dados são geridos ao longo dos seus ciclos de vida.",
+  "measure": "A entidade deve realizar atualizações de segurança dos seus sistemas regularmente e deve aplicar patches adequados nas suas aplicações e sistemas, sempre que possível. Na eventual impossibilidade da aplicação de atualizações de segurança, a entidade deve aplicar controlos compensatórios em função do risco. A entidade deve garantir a manutenção periódica dos equipamentos e demais recursos físicos existentes. A entidade aprova as ações de manutenção de software e hardware.",
+  "evidence": "Evidência técnica das atualizações de segurança e aplicação de patches nas aplicações e sistemas. Evidência técnica de aplicação de controlos compensatórios, que sejam aplicados de acordo com uma análise de risco, na eventual impossibilidade de realização de atualizações de segurança e de aplicação de patches. Registo da execução de manutenções de equipamentos e demais recursos físicos. Registo da aprovação das ações de manutenção de software e hardware.",
+  "first": true
+ },
+ {
+  "code": "ID.AR-1",
+  "title": "Vulnerabilidades identificadas",
+  "control": "As vulnerabilidades dos ativos são identificadas e documentadas com base na metodologia definida.",
+  "measure": "A entidade deve identificar vulnerabilidades dos seus ativos.",
+  "evidence": "Registo documentado das vulnerabilidades identificadas."
+ },
+ {
+  "code": "ID.AR-4",
+  "title": "Probabilidade e impacto das ameaças",
+  "control": "São identificados e registados potenciais impactos e as respetivas probabilidades de ameaças.",
+  "measure": "A entidade deve determinar e registar, no processo de gestão dos riscos, a probabilidade de concretização de ameaças e avaliar os respetivos potenciais impactos.",
+  "evidence": "Critérios para determinar a probabilidade das ameaças e para a avaliar os potenciais impactos das mesmas."
+ },
+ {
+  "code": "ID.AR-5",
+  "title": "Avaliação dos riscos",
+  "control": "A entidade avalia os riscos identificados.",
+  "measure": "A entidade deve realizar avaliações do risco com base na análise de ameaças, vulnerabilidades, probabilidades e impactos nos processos e em todos os ativos que garantam a continuidade do funcionamento das redes e sistemas de informação que utilizam, incluindo os ativos que garantam a prestação dos serviços críticos.",
+  "evidence": "Evidência da gestão quotidiana que demonstre realização de avaliações do risco tendo como base a análise de ameaças, vulnerabilidades, probabilidades e impactos nos processos e ativos organizacionais."
+ },
+ {
+  "code": "ID.AR-6",
+  "title": "Proteções para os riscos encontrados",
+  "control": "A entidade garante que as respostas aos riscos são identificadas e priorizadas.",
+  "measure": "A entidade implementa controlos de segurança para os riscos identificados.",
+  "evidence": "Evidência técnica da implementação de controlos de segurança para os riscos identificados."
+ },
+ {
+  "code": "ID.AR-7",
+  "title": "Tratamento das vulnerabilidades conhecidas",
+  "control": "A entidade define processos para receber informação, analisar e responder a vulnerabilidades provenientes de fontes internas e externas.",
+  "measure": "A entidade deve tratar as vulnerabilidades que tenha conhecimento.",
+  "evidence": "Registo da identificação e de tratamento das vulnerabilidades."
+ },
+ {
+  "code": "ID.MC-3",
+  "title": "Lições aprendidas depois de um incidente",
+  "control": "As melhorias são identificadas a partir da execução de processos, procedimentos e atividades operacionais.",
+  "measure": "A entidade deve efetuar avaliações pós-incidentes para identificar as lições aprendidas e, consequentemente, melhorar os processos/procedimentos/tecnologias para reforçar a sua ciber-resiliência.",
+  "evidence": "Registo documentado das avaliações pós-incidentes, com identificação de lições aprendidas, definição e implementação de melhorias."
+ },
+ {
+  "code": "PR.GA-1",
+  "title": "Contas e palavras-passe geridas",
+  "control": "Os ciclos de vida de gestão de identidades são definidos.",
+  "measure": "As identidades e credenciais de dispositivos, serviços e utilizadores devem ser geridas. A entidade deverá implementar uma Política de Palavra-passe e uma Política de Gestão de Identidades, Autenticação e Controlo de Acessos.",
+  "evidence": "Evidência técnica da gestão de identidades e respetivas credenciais de dispositivos, serviços e utilizadores. Política de Gestão de Identidades, Autenticação e Controlo de Acessos aprovada e implementada. Política de Palavra-passe aprovada e implementada.",
+  "first": true
+ },
+ {
+  "code": "PR.GA-3",
+  "title": "Verificação em dois passos",
+  "control": "São definidos mecanismos de autenticação de utilizadores, dispositivos e outros ativos de sistemas de informação.",
+  "measure": "A entidade deve implementar autenticação multifator (MFA) nos acessos remotos e contas privilegiadas.",
+  "evidence": "Evidência técnica da implementação de autenticação multifator (MFA) nos acessos remotos e contas privilegiadas.",
+  "first": true
+ },
+ {
+  "code": "PR.GA-5",
+  "title": "Cada pessoa só tem os acessos de que precisa",
+  "control": "A entidade aplica na sua gestão de acessos, os princípios do menor privilégio e da segregação de funções.",
+  "measure": "As permissões de acesso dos utilizadores aos sistemas da entidade devem ser definidas e geridas, em conformidade com a Política de Gestão de Identidades, Autenticação e Controlo de Acessos existente, sendo que as permissões de acesso devem ser revistas periodicamente. Os acessos aos dados, informações e tecnologias críticas, devem ser identificados de acordo com o princípio do menor privilégio. A entidade deve garantir que não são atribuídos privilégios de administração por defeito.",
+  "evidence": "Registo documentado da definição e evidência técnica da gestão de acessos dos utilizadores aos sistemas da entidade em conformidade com a Política de Gestão de Identidades, Autenticação e Controlo de Acessos. Inclusão na Política de Gestão de Identidades, Autenticação e Controlo de Acessos de critérios que garantam a aplicação do princípio do menor privilégio. Registo documentado dos utilizadores com privilégios de administração atribuídos e respetiva aprovação.",
+  "first": true
+ },
+ {
+  "code": "PR.GA-6",
+  "title": "Zonas de acesso restrito",
+  "control": "Os controlos de acesso físico a ativos da entidade são geridos, monitorizados e aplicados em função do risco.",
+  "measure": "A entidade deve definir quais são as zonas de acesso restrito que alojam informação confidencial, e/ou redes e/ou sistemas de informação e deve protegê-las.",
+  "evidence": "Evidência da definição das zonas de acesso restrito. Evidência da aplicação de medidas para proteção das zonas de acesso restrito."
+ },
+ {
+  "code": "PR.GA-7",
+  "title": "Acessos remotos controlados",
+  "control": "A entidade gere os seus acessos remotos.",
+  "measure": "A entidade deve definir e documentar a lista de utilizadores e dispositivos com permissão para aceder remotamente às suas redes e sistemas. A entidade deve implementar controlos de segurança adequados para proteger as suas redes e sistemas quando acedidos remotamente.",
+  "evidence": "Registo documentado dos utilizadores e dispositivos autorizados a aceder remotamente a redes e sistemas da entidade. Evidência técnica da implementação de controlos de segurança para proteção adequada de ligações remotas aos sistemas da entidade."
+ },
+ {
+  "code": "PR.FC-1",
+  "title": "Sensibilização da equipa",
+  "control": "Todo o pessoal é sensibilizado e formado em matérias de cibersegurança.",
+  "measure": "A entidade deve garantir que o pessoal é sensibilizado em matéria de cibersegurança e que os mesmos participam em ações de sensibilização periodicamente.",
+  "evidence": "Registo documentado da participação do pessoal em ações de sensibilização em matéria de cibersegurança.",
+  "first": true
+ },
+ {
+  "code": "PR.FC-2",
+  "title": "Formação da gestão",
+  "control": "O pessoal com funções especializadas em cibersegurança e os órgãos de gestão, direção e administração recebem formação adequada para o exercício das suas funções.",
+  "measure": "A entidade deve assegurar que os membros dos órgãos de gestão, direção e administração completam formações periódicas em matéria de cibersegurança.",
+  "evidence": "Registo documentado da participação periódica dos membros dos órgãos de gestão, direção e administração em ações de formação em matéria de cibersegurança."
+ },
+ {
+  "code": "PR.SD-2",
+  "title": "Dados sensíveis cifrados",
+  "control": "A entidade protege a confidencialidade, integridade e disponibilidade dos dados em trânsito.",
+  "measure": "A entidade deve implementar mecanismos criptográficos para o acesso aos dados e informação considerada crítica/sensível.",
+  "evidence": "Evidência técnica da implementação de mecanismos criptográficos para os dados em trânsito."
+ },
+ {
+  "code": "PR.SD-5",
+  "title": "Cópias de segurança",
+  "control": "São realizadas, mantidas e testadas cópias de segurança dos dados da entidade.",
+  "measure": "Devem ser realizadas regularmente cópias de segurança de dados críticos para garantir a continuidade de negócio. A entidade deve armazenar as cópias de segurança num sistema distinto do dispositivo no qual os dados originais estão alojados.",
+  "evidence": "Evidência técnica da execução regular de cópias de segurança, e armazenamento num sistema distinto do dispositivo no qual os dados originais estão alojados.",
+  "first": true
+ },
+ {
+  "code": "PR.SP-1",
+  "title": "Configuração base dos sistemas",
+  "control": "É criada e mantida uma configuração base de redes e sistemas de informação que incorpora os princípios de segurança.",
+  "measure": "A entidade deve manter uma configuração base de redes e sistemas de informação que incorpora os princípios de segurança.",
+  "evidence": "Registo da configuração base aplicada nos diferentes sistemas e componentes de rede da entidade."
+ },
+ {
+  "code": "PR.SP-2",
+  "title": "Registos de atividade guardados e revistos",
+  "control": "Os logs de sistemas e o histórico de atividades são documentados, implementados e revistos.",
+  "measure": "Os logs dos ativos devem ser recolhidos, guardados, protegidos e revistos regularmente. A definição da duração do armazenamento dos logs deve ter em conta a análise do risco dos sistemas e das atividades e o princípio da proporcionalidade.",
+  "evidence": "Evidência técnica da recolha, armazenamento e análise regular dos logs dos sistemas da entidade."
+ },
+ {
+  "code": "PR.SP-3",
+  "title": "Programas não autorizados bloqueados",
+  "control": "A instalação e execução de software não autorizado são impedidas.",
+  "measure": "A entidade deve impedir a instalação e execução de software não autorizado. A entidade deve implementar tecnologias de filtro de rede, e-mail e web.",
+  "evidence": "Evidência técnica de configuração implementada para impedir a instalação e execução de software não autorizado. Evidência técnica da implementação de tecnologias de filtro de rede, e-mail e web."
+ },
+ {
+  "code": "PR.RI-1",
+  "title": "Firewall, redes separadas e Wi-Fi seguro",
+  "control": "A entidade protege a integridade das redes de comunicações.",
+  "measure": "As firewalls devem ser instaladas, configuradas e as suas regras permanentemente atualizadas em todas as redes da entidade. A entidade deve proteger a integridade da rede dos seus sistemas críticos através da incorporação da segmentação e segregação da rede. Todos os pontos de acesso a redes sem fio da entidade devem ser configurados de forma segura, geridos e monitorizados de forma a prevenir acessos não autorizados e assegurar a integridade da rede.",
+  "evidence": "Evidência técnica da instalação e ativação de firewalls em todas as redes da entidade. Evidência técnica da segmentação e segregação das redes. Evidência técnica da configuração segura dos pontos de acesso a redes sem fio da entidade, da sua gestão e monitorização.",
+  "first": true
+ },
+ {
+  "code": "DE.MC-1",
+  "title": "Tráfego da rede vigiado",
+  "control": "As redes e sistemas de informação são monitorizados para detetar potenciais incidentes.",
+  "measure": "Devem ser corretamente configuradas, instaladas e atualizadas soluções de monitorização de tráfego da rede, nomeadamente, através de firewalls e proteção contra atividade não autorizada e potencialmente maliciosa.",
+  "evidence": "Evidência técnica de instalação, configuração e atualização de soluções de monitorização de tráfego da rede e proteção contra atividade não autorizada e potencialmente maliciosa."
+ },
+ {
+  "code": "DE.MC-4",
+  "title": "Proteção em cada computador",
+  "control": "A entidade identifica e implementa mecanismos para deteção de atividade maliciosa.",
+  "measure": "A entidade deve instalar e atualizar ferramentas de monitorização de postos cliente (endpoints) por forma a detetar atividade maliciosa.",
+  "evidence": "Evidência técnica da instalação de ferramentas de monitorização de postos cliente, e da sua atualização.",
+  "first": true
+ },
+ {
+  "code": "DE.MC-5",
+  "title": "Aplicações aprovadas e equipamentos pessoais",
+  "control": "A utilização de aplicações não autorizadas em dispositivos móveis é detetada.",
+  "measure": "A entidade deve definir uma lista de aplicações aprovadas para uso em ativos corporativos. Todas as exceções devem ser aprovadas e documentadas. Em caso de utilização de dispositivos pessoais para fins profissionais, a entidade deve definir, na sua Política de Uso Aceitável, critérios a utilização de dispositivos pessoais no trabalho (BYOD).",
+  "evidence": "Registo das aplicações aprovadas para uso em ativos corporativos. Documentação da aprovação das exceções. Registo da inclusão de critérios para a Utilização de Dispositivos Pessoais no Trabalho (BYOD) na Política de Uso Aceitável."
+ },
+ {
+  "code": "DE.AE-2",
+  "title": "Eventos de segurança recolhidos",
+  "control": "Os eventos são recolhidos e correlacionados a partir de várias fontes e sensores.",
+  "measure": "A funcionalidade de recolha de eventos de segurança dos sistemas e aplicações deve estar ativa, e esta informação deve ser analisada e preservada através de cópias de segurança, durante um período previamente definido pela entidade.",
+  "evidence": "Evidência técnica da recolha sistemática de eventos. Evidência técnica da preservação da informação da análise de eventos através de cópias de segurança."
+ },
+ {
+  "code": "DE.AE-6",
+  "title": "Critérios para declarar um incidente",
+  "control": "Os critérios para a declaração de incidentes são definidos.",
+  "measure": "A entidade deve definir os limites a considerar quando um evento, conjunto de eventos ou correlação de múltiplos eventos, configura um incidente.",
+  "evidence": "Registo da definição dos limites que determinam quando um evento ou correlação de múltiplos eventos configura um incidente."
+ },
+ {
+  "code": "RS.GI-1",
+  "title": "Quem faz o quê num incidente",
+  "control": "O Plano de Resposta a Incidentes é executado, em coordenação com as partes interessadas, durante ou após a ocorrência de um incidente.",
+  "measure": "O Plano de Resposta a Incidentes deve incluir as funções, as responsabilidades e as competências dos envolvidos e deve ser executado durante ou logo após um incidente.",
+  "evidence": "Registo da inclusão das funções, responsabilidades e competências dos envolvidos no Plano de Resposta a Incidentes."
+ },
+ {
+  "code": "RS.NC-1",
+  "title": "Comunicação de incidentes",
+  "control": "As partes interessadas são informadas dos incidentes.",
+  "measure": "A entidade deve comunicar ao seu pessoal, de forma clara e simples, a ocorrência de incidentes. Os incidentes com impacto significativo devem ser notificados à autoridade competente nos termos do Regime Jurídico da Cibersegurança.",
+  "evidence": "Evidência da partilha de informações quanto à ocorrência de incidentes."
+ },
+ {
+  "code": "RC.PR-1",
+  "title": "Procedimentos de recuperação",
+  "control": "A entidade segue um plano de recuperação durante ou após um incidente.",
+  "measure": "Devem ser desenvolvidos e executados procedimentos de recuperação de incidentes, de acordo com o Plano de Resposta a Incidentes.",
+  "evidence": "Registo das ações tomadas em resposta a incidentes."
+ },
+ {
+  "code": "RC.PR-3",
+  "title": "Cópias verificadas antes de repor",
+  "control": "A integridade das cópias de segurança e de outros ativos de restauro é verificada antes da sua utilização.",
+  "measure": "A integridade das cópias de segurança deve ser verificada antes da sua utilização no âmbito da recuperação pós incidente.",
+  "evidence": "Registo das ações tomadas em resposta a incidentes, que inclua a verificação da integridade das cópias de segurança.",
+  "first": true
+ }
+]
