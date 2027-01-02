@@ -49,15 +49,15 @@ The official text of every measure and of the evidence it asks for is in [refere
 
 | Measure | Look for |
 |---|---|
-| PR.GA-1 identities and passwords | Hard-coded or shared credentials, secrets in git history, password hashing, disabling an account ends its sessions |
+| PR.GA-1 identities and passwords | Hard-coded or shared credentials, secrets in git history, password hashing, disabling an account or changing its role ends its sessions |
 | PR.GA-3 two-step login | MFA enforced on admin and remote access, not merely available |
-| PR.GA-5 least privilege | Authorisation on the server for every private route, object-level checks, database rules, default admin accounts, over-broad API keys and cloud roles |
+| PR.GA-5 least privilege | Authorisation on the server for every private route, object-level checks, database rules, default admin accounts, over-broad API keys and cloud roles, an application that uses the database's owner account |
 | PR.GA-7 remote access | SSH, VPN and RDP configuration, password login, exposed admin panels |
 | PR.SD-2 encryption | TLS everywhere, certificate checks switched off (`rejectUnauthorized: false`, `verify=False`, `-k`), sensitive data sent or stored in clear |
-| PR.SD-5, RC.PR-3 backups | Backup jobs, a copy on a separate system, integrity checks, a tested restore |
-| PR.SP-1 base configuration | Infrastructure as code, hardening, security headers, debug mode in production |
+| PR.SD-5, RC.PR-3 backups | Backup jobs, a copy on a separate system, integrity checks, a tested restore. Then follow the job when the copy fails: does it stop, does anyone find out, and does it still delete the older copies? |
+| PR.SP-1 base configuration | Infrastructure as code, hardening, security headers, debug mode in production. Can one bad request stop the service (an error nobody catches, input with no size limit), and does anything start it again? No basic measure is about availability alone: report it here and say so |
 | PR.SP-2, DE.AE-2 logs | Login, permission and admin events recorded, protected and kept for a set period, with no passwords or tokens in them |
-| PR.RI-1, DE.MC-1 network | Firewall rules, databases open to the internet, network separation, traffic monitoring |
+| PR.RI-1, DE.MC-1 network | Firewall rules, databases open to the internet (ports published by Docker can bypass a firewall on the same server, such as ufw), network separation, traffic monitoring |
 | ID.GA-2 software list | Lockfiles, container images, an SBOM |
 | ID.GA-4 supplier services | Third-party APIs, hosting, scripts and SDKs actually in use |
 | ID.GA-7 updates | Unsupported runtimes, systems and packages; an update routine |
