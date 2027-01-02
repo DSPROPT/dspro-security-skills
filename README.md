@@ -35,6 +35,8 @@ A revisão QNRCS só lê o projeto. Mostra-lhe o que encontrou e não altera nad
 
 Se tiver um relatório do Bandit, Lynis, Vuls, testssl.sh, ZAP, Nmap ou Greenbone OpenVAS, guarde-o na pasta do projeto, fora do git. A revisão lê-o, confirma cada ponto e junta-o à medida certa. Veja [as oito ferramentas](skills/qnrcs-review/references/tools.md) e as regras de uso. As que analisam sistemas em funcionamento só podem ser usadas nos seus, ou com autorização escrita do dono.
 
+Para uma procura mais funda de falhas no código, a revisão também lê o relatório do [security-audit](https://github.com/cloudflare/security-audit-skill), uma skill aberta da Cloudflare, e liga cada falha confirmada à medida da lei.
+
 ## O que não faz
 
 - **Não certifica.** É uma análise indicativa, não uma auditoria nem um parecer jurídico. Quem decide se uma entidade está abrangida, e em que nível, é a autoridade competente.

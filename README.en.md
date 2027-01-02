@@ -35,6 +35,8 @@ The QNRCS review only reads the project. It shows you what it found and changes 
 
 If you have a report from Bandit, Lynis, Vuls, testssl.sh, ZAP, Nmap or Greenbone OpenVAS, save it in the project folder, outside git. The review reads it, confirms each point and ties it to the right measure. See [the eight tools](skills/qnrcs-review/references/tools.md) and the rules for using them. The ones that scan live systems may only be used on your own, or with the owner's written permission.
 
+For a deeper search for flaws in the code, the review also reads the report of [security-audit](https://github.com/cloudflare/security-audit-skill), an open skill by Cloudflare, and ties each confirmed flaw to a measure in the law.
+
 ## What it does not do
 
 - **It does not certify.** This is an indicative review, not an audit or legal advice. The competent authority decides whether an entity is covered, and at which level.

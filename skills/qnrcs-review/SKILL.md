@@ -23,7 +23,11 @@ The official text of every measure and of the evidence it asks for is in [refere
 
 1. **Scope.** Establish what is being reviewed (app, servers, both), where it runs and who maintains it. Ask only what the files do not answer.
 2. **Read** `references/measures.json`.
-3. **Inspect** the project with the table below. Follow the real path of a request: a guard that exists but is not called is a gap. If the project has a report from a security tool, or the user wants to check a server, network or live site, read [references/tools.md](references/tools.md) first.
+3. **Inspect** the project with the table below, in two passes:
+   - **What is there.** Follow the real path of a request, from the input to the place where it matters. A guard that exists but is not called is a gap.
+   - **What should be there.** A missing control leaves no bad line to find, so ask for it. For each route, job, form, upload and stored secret: who may use it, what limits it, what is recorded? Compare it with its neighbours; the one route without the check the others have is the usual gap.
+
+   If the project has a report from a security tool, or the user wants to check a server, network or live site, read [references/tools.md](references/tools.md) first.
 4. **Give each of the 43 measures one status:**
 
    | Status | Value | When |
@@ -35,7 +39,10 @@ The official text of every measure and of the evidence it asks for is in [refere
    | Não aplicável | `na` | It cannot apply, with the reason written down |
 
    A measure that also asks for a policy or a record is at most `partial` until someone shows that document.
-5. **Check each gap again** before reporting it: open the file, confirm the line, and look for a control elsewhere (proxy, platform, middleware).
+5. **Try to prove each gap wrong** before reporting it. Open the file, confirm the line, and look for the control elsewhere (proxy, platform, middleware, database rules, a caller). Then:
+   - **Disproved:** drop it.
+   - **Confirmed:** report it. Say what could happen: who could abuse it and what they would get, or what the company would lose, as with a missing backup. If you cannot say either, it is advice, not something to treat first.
+   - **One fact outside the files decides it** (a firewall, a hosting setting, a contract): do not drop it and do not state it as certain. Write it as a condition, "se a porta 5432 estiver aberta à internet, …", with who can check it and where, and add it to the questions. The status follows only what the files prove.
 6. **Report**, then ask which gaps to fix.
 
 ## What code can show
@@ -66,7 +73,7 @@ Write it in the client's language, European Portuguese by default, in plain word
 1. **Resumo**: what was reviewed, what was not, and the count per status.
 2. **Tratar primeiro**: confirmed gaps, worst first. Rank by what an attacker could do today, then by `first`. For each: what is wrong, what could happen, where, how to fix it, measure code.
 3. **As 43 medidas**: code, title, status, evidence.
-4. **Perguntas ao cliente**: one short question for each `todo` that matters.
+4. **Perguntas ao cliente**: one short question for each `todo` that matters, and for each condition left open in step 5. Say what the answer would change and who is likely to know it.
 5. This note: "Análise indicativa face ao nível Básico (Anexo III do Regulamento n.º 756/2026). Não é uma certificação, uma auditoria nem um parecer jurídico. Sem ligação ao CNCS."
 
 The report lists weak points. Save it where the user asks, keep it out of git and do not publish it.
