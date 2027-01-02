@@ -23,7 +23,7 @@ The official text of every measure and of the evidence it asks for is in [refere
 
 1. **Scope.** Establish what is being reviewed (app, servers, both), where it runs and who maintains it. Ask only what the files do not answer.
 2. **Read** `references/measures.json`.
-3. **Inspect** the project with the table below. Follow the real path of a request: a guard that exists but is not called is a gap.
+3. **Inspect** the project with the table below. Follow the real path of a request: a guard that exists but is not called is a gap. If the project has a report from a security tool, or the user wants to check a server, network or live site, read [references/tools.md](references/tools.md) first.
 4. **Give each of the 43 measures one status:**
 
    | Status | Value | When |

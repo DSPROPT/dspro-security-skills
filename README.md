@@ -31,6 +31,10 @@ Abra o projeto no agente e peça, por exemplo:
 
 A revisão QNRCS só lê o projeto. Mostra-lhe o que encontrou e não altera nada até escolher o que corrigir.
 
+### Com relatórios de outras ferramentas
+
+Se tiver um relatório do Bandit, Lynis, Vuls, testssl.sh, ZAP, Nmap ou Greenbone OpenVAS, guarde-o na pasta do projeto, fora do git. A revisão lê-o, confirma cada ponto e junta-o à medida certa. Veja [as oito ferramentas](skills/qnrcs-review/references/tools.md) e as regras de uso. As que analisam sistemas em funcionamento só podem ser usadas nos seus, ou com autorização escrita do dono.
+
 ## O que não faz
 
 - **Não certifica.** É uma análise indicativa, não uma auditoria nem um parecer jurídico. Quem decide se uma entidade está abrangida, e em que nível, é a autoridade competente.
